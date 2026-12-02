@@ -11,6 +11,13 @@ A portable Windows build of [mat2](https://github.com/jvoisin/mat2), the metadat
 | `__ZIP__` | the program (Windows) | `__SHA256__` |
 | `__SOURCES_ZIP__` | corresponding source code of everything inside (GPL/LGPL) | `__SOURCES_SHA256__` |
 
+### How to use it
+
+- **Window:** double-click `Start-mat2-window.cmd`. Drag files onto the window (or click "Add files..."), look at the metadata found in each file, click "Clean files", and compare with what is left in the cleaned copy. Your originals are never changed; each cleaned copy is saved under a new name (`NAME.cleaned.EXT`).
+- **Without the window:** drag files onto `Clean-files-with-mat2.cmd`, or use `mat2.cmd` on the command line.
+
+The window was tried by hand on one Windows PC (adding files, dragging files in, cleaning). Please report problems.
+
 ### Tested on Windows
 
 Cleaning and re-checking worked for: **JPG, DOCX, PDF, XLSX, PPTX.**
